@@ -12,40 +12,20 @@
 
 <div style="display: inline_block"><br/>
       <img align="left" 
-         alt="Java"
+         alt="Linux"
          width="60px"
          style="padding-right: 20px";
-         src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original-wordmark.svg" />
+         src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg" />
       <img align="left"
-         alt="Spring"
+         alt="Kalilinux"
          width="60px"
          style="padding-right: 20px";
-         src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/spring/spring-original-wordmark.svg" />
+         src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/kalilinux/kalilinux-original-wordmark.svg" />
       <img align="left"
-         alt="react"
+         alt="python"
          width="60px"
          style="padding-right: 20px";
-         src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" />
-      <img align="left"
-         alt="postgresql"
-         width="60px"
-         style="padding-right: 20px";
-         src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-plain-wordmark.svg" />
-      <img align="left"
-         alt="mysql"
-         width="60px"
-         style="padding-right: 20px";
-         src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original-wordmark.svg" />
-      <img align="left"
-         alt="docker"
-         width="60px"
-         style="padding-right: 20px";
-         src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original-wordmark.svg" />
-      <img align="left"
-         alt="aws"
-         width="60px"
-         style="padding-right: 20px"; 
-         src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" />
+         src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original-wordmark.svg" />
 </div>
 
 <br/> 
